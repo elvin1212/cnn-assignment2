@@ -1,0 +1,21 @@
+[project]
+name = "cifar10-cnn-api"
+version = "0.1.0"
+description = "FastAPI server serving a CIFAR-10 CNN classifier"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi",
+  "uvicorn[standard]",
+  "python-multipart",
+  "pillow",
+  "torch",
+  "torchvision",
+]
+
+[tool.setuptools]
+packages = ["app", "helper_lib"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+

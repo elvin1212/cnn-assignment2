@@ -1,0 +1,1 @@
+# Helper library for neural network projects
